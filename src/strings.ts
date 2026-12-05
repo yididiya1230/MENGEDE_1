@@ -1,0 +1,656 @@
+export type Lang = "en" | "am" | "om" | "ti";
+export type Tri = { en: string; am: string; om: string; ti?: string };
+
+/** UI chrome strings. English is the fallback for every missing key. */
+export const STRINGS: Record<string, Tri> = {
+  "brand.tagline": {
+    en: "Knowledge Before Risk. Awareness Before Harm.",
+    am: "ከአደጋ በፊት ዕውቀት። ከጉዳት በፊት ግንዛቤ።",
+    om: "Beekumsi Balaa Dura. Hubannoon Miidhaa Dura.",
+  },
+  "common.skip": { en: "Skip to main content", am: "ወደ ዋና ይዘት ዝለል", om: "Gara qabiyyee ijootti darbi" },
+  "common.language": { en: "Language", am: "ቋንቋ", om: "Afaan" },
+  "common.menu": { en: "Menu", am: "ዝርዝር", om: "Tarree" },
+  "common.learnMore": { en: "Open lesson", am: "ትምህርቱን ክፈት", om: "Barumsa bani" },
+  "common.important": { en: "Important", am: "አስፈላጊ", om: "Barbaachisaa" },
+  "common.source": { en: "Source", am: "ምንጭ", om: "Madda" },
+  "common.sampleData": {
+    en: "Sample data for a prototype",
+    am: "ለናሙና ፕሮግራም የተዘጋጀ መረጃ",
+    om: "Odeeffannoo fakkeenyaaf qophaa'e",
+  },
+
+  "nav.home": { en: "Home", am: "መነሻ", om: "Fuula Duraa" },
+  "nav.learn": { en: "Learn", am: "ትምህርት", om: "Barumsa" },
+  "nav.agency": { en: "Agency check", am: "ኤጀንሲ ማረጋገጫ", om: "Mirkaneessa Ejensii" },
+  "nav.quiz": { en: "Quiz", am: "ፈተና", om: "Qormaata" },
+  "nav.support": { en: "Support", am: "ድጋፍ", om: "Deeggarsa" },
+  "nav.about": { en: "About", am: "ስለ እኛ", om: "Waa'ee Keenya" },
+  "nav.privacy": { en: "Privacy", am: "ግላዊነት", om: "Dhuunfummaa" },
+
+  "home.eyebrow": {
+    en: "Employment safety education for women in Ethiopia",
+    am: "በኢትዮጵያ ለሚገኙ ሴቶች የሥራ ደህንነት ትምህርት",
+    om: "Barnoota nageenya hojii dubartoota Itoophiyaatiif",
+  },
+  "home.h1": {
+    en: "Knowledge before risk. Awareness before harm.",
+    am: "ከአደጋ በፊት ዕውቀት። ከጉዳት በፊት ግንዛቤ።",
+    om: "Balaa dura beekumsa. Miidhaa dura hubannoo.",
+  },
+  "home.lede": {
+    en: "A calm, private field guide for women preparing to look for work — in a nearby town or abroad. No account, no personal data. Just clear information you can act on today.",
+    am: "በአቅራቢያው ከተማ ወይም በውጭ ሀገር ሥራ ለመፈለግ ለሚዘጋጁ ሴቶች ጸጥ ያለ የግል መመሪያ። አካውንት የለም፣ የግል መረጃ አይቀመጥም፤ ዛሬ ልታከናውኑት የሚችሉ ግልጽ መረጃ ብቻ።",
+    om: "Qajeelfama calallaa fi dhuunfaa dubartoota magaalaa dhihoo ykn biyya alaatti hojii barbaaduu qophaa'aniif. Herrega hin barbaachisu, odeeffannoon dhuunfaa hin kuufamu — odeeffannoo ifa ta'e har'a fayyadamuu dandeessu qofa.",
+  },
+  "home.cta.learn": { en: "Start with the lessons", am: "በትምህርቶቹ ጀምሩ", om: "Barumsa irraa jalqabi" },
+  "home.cta.check": { en: "Check an agency", am: "ኤጀንሲ ያረጋግጡ", om: "Ejensii mirkaneessi" },
+  "home.heroAlt": {
+    en: "A woman with a small travel bag waiting at a sunlit bus station at dawn",
+    am: "ሴት በትንሽ የጉዞ ቦርሳ ጠዋት በፀሐይ በሚበራ የአውቶቡስ ጣቢያ ስትጠብቅ",
+    om: "Dubartii boorsaa imalaa xiqqoo qabattee iddoo buufata konkolaataa ganama ifaadhaan eegdu",
+  },
+  "home.modules.kicker": { en: "Four ways in", am: "አራት መንገዶች", om: "Karaa afur" },
+  "home.modules.title": { en: "What you can do here", am: "እዚህ ምን ማድረግ ይችላሉ", om: "Asitti maal gochuu dandeessa" },
+  "home.modules.lede": {
+    en: "Each part stands alone. Start where your question is, and leave with something concrete.",
+    am: "እያንዳንዱ ክፍል ራሱን የቻለ ነው። ጥያቄዎ ካለበት ይጀምሩ፣ በአንድ ተጨባጭ ነገር ይውጡ።",
+    om: "Kutaan tokkoon tokkoon isaa of danda'a. Gaaffiin kee jiru irraa jalqabi, wanta qabatamaa ta'e waliin ba'i.",
+  },
+  "home.card.learn.title": { en: "Learn the basics", am: "መሰረታዊውን ይማሩ", om: "Bu'uura baradhu" },
+  "home.card.learn.body": {
+    en: "Six short lessons on rights, contracts, agencies, coercion, trafficking and where to find trusted help.",
+    am: "ስለ መብቶች፣ ውል፣ ኤጀንሲ፣ ጫና፣ ሰው ዝውውር እና እምነት ስለሚጣልባቸው ድጋፎች ስድስት አጭር ትምህርቶች።",
+    om: "Mirga, waliigaltee, ejensii, dirqama, daldala namaa fi gargaarsa amanamaa irratti barumsa gabaabaa jaha.",
+  },
+  "home.card.agency.title": { en: "Check an agency", am: "ኤጀንሲ ያረጋግጡ", om: "Ejensii mirkaneessi" },
+  "home.card.agency.body": {
+    en: "Search our sample list, read the status chips, and understand what an official warning really means.",
+    am: "በናሙና ዝርዝራችን ይፈልጉ፣ የሁኔታ ምልክቶችን ያንብቡ፣ ይፋዊ ማስጠንቀቂያ ትርጉሙን ይረዱ።",
+    om: "Tarree fakkeenyaa keenya keessatti barbaadi, mallattoo haalaa dubbisi, akeekkachiisni seera qabeessi maal jechuu akka ta'e hubadhu.",
+  },
+  "home.card.quiz.title": { en: "Test your judgement", am: "ግንዛቤዎን ይፈትኑ", om: "Hubannoo kee qormaadhu" },
+  "home.card.quiz.body": {
+    en: "Ten questions with instant explanations, so you can rehearse a risky situation before it reaches you.",
+    am: "አስር ጥያቄዎች ከፈጣን ማብራሪያ ጋር፤ አደገኛ ሁኔታ ከመድረሱ በፊት ይለማመዱ።",
+    om: "Gaaffii kudhan ibsa battalaa waliin — haala balaa ta'e osoo hin mudatin dura shaakali.",
+  },
+  "home.card.support.title": { en: "Find trusted support", am: "የታመነ ድጋፍ ያግኙ", om: "Deeggarsa amanamaa argadhu" },
+  "home.card.support.body": {
+    en: "A prototype support directory where every entry is labelled with what still needs checking. No phone numbers are published until a human reviewer confirms them.",
+    am: "እያንዳንዱ መረጃ ምን ማረጋገጫ እንደሚያስፈልገው ተገልጾ የቀረበበት የናሙና የድጋፍ ማውጫ። ሰብአዊ ገምጋሚ እስኪያረጋግጥ ምንም የስልክ ቁጥር አይታተምም።",
+    om: "Galmee deeggarsa fakkeenyaa kan galmeen tokkoon tokkoon isaa mirkaneessi maal akka barbaachisu ibsu. Hanga namni sakatta'u mirkaneessuu, lakkoofsi bilbilaa hin maxxanfamu.",
+  },
+  "home.protect.kicker": { en: "By design", am: "በንድፍ ደረጃ", om: "Karoorsaan" },
+  "home.protect.title": { en: "How Mengede protects you", am: "መንገዴ እንዴት ይጠብቅዎታል", om: "Mengedeen akkamitti si eega" },
+  "home.protect.1.title": { en: "Free, always", am: "ሁልጊዜ ነፃ", om: "Yeroo hunda bilisaa" },
+  "home.protect.1.body": {
+    en: "No fee, no subscription, no premium tier. The lessons are the whole product.",
+    am: "ክፍያ የለም፣ የደንበኝነት ምዝገባ የለም፣ ልዩ ደረጃ የለም። ትምህርቶቹ ሙሉው ምርት ናቸው።",
+    om: "Kaffaltiin hin jiru, galmee maamilaa hin jiru. Barumsawwanuma guutummaa ta'e dha.",
+  },
+  "home.protect.2.title": { en: "No registration", am: "ምዝገባ የለም", om: "Galmeen hin barbaachisu" },
+  "home.protect.2.body": {
+    en: "Nothing to create, nothing to log in to. Open a page and read it.",
+    am: "ለመፍጠር የሚያስፈልግ ነገር የለም፤ ለመግባት የሚያስፈልግ ነገር የለም። ገጹን ከፍተው ያንብቡ።",
+    om: "Uumamuun hin barbaachisu, seenuun hin barbaachisu. Fuula baniitii dubbisi.",
+  },
+  "home.protect.3.title": { en: "Saved on your device only", am: "በመሣሪያዎ ላይ ብቻ ይቀመጣል", om: "Meeshaa kee irratti qofa kuufama" },
+  "home.protect.3.body": {
+    en: "Your language choice, the lessons you open and your best quiz score stay in this browser. No names, no stories, no tracking.",
+    am: "የቋንቋ ምርጫዎ፣ የሚከፍቷቸው ትምህርቶችና ምርጥ የፈተና ውጤትዎ በዚህ አሳሽ ውስጥ ይቆያሉ። ስሞች የሉም፣ ታሪኮች የሉም፣ ክትትል የለም።",
+    om: "Filannoon afaanii, barumsawwan bantee fi qabxii qormaataa kee gaarii browser kana keessa turu. Maqaan hin jiru, seenaan hin jiru, hordoffiin hin jiru.",
+  },
+
+  /* home — learner dashboard */
+  "home.dash.kicker": { en: "Your starting point", am: "የመነሻ ቦታዎ", om: "Bakka jalqabaa kee" },
+  "home.dash.title": {
+    en: "Pick up where you left off",
+    am: "ካቆሙበት ይቀጥሉ",
+    om: "Iddoo dhiiste irraa itti fufi",
+  },
+  "home.dash.lede": {
+    en: "Lessons you open and your best quiz score are saved in this browser, so you can see your own route. Nothing is sent to an account or a server.",
+    am: "የከፈቷቸው ትምህርቶችና ምርጥ የፈተና ውጤትዎ በዚህ አሳሽ ውስጥ ይቀመጣሉ፤ የራስዎን መንገድ እንዲያዩ ነው። ወደ አካውንት ወይም ሰርቨር ምንም አይላክም።",
+    om: "Barumsawwan banatte fi qabxii qormaataa kee gaarii browser kana keessatti kuufamu; karaa kee ofii keetii ilaaluuf. Herrega ykn sarvarii tokkotti wanti hin ergamu.",
+  },
+  "home.dash.privacy": {
+    en: "No account, no fee, no tracking. Saved on this device only.",
+    am: "አካውንት የለም፣ ክፍያ የለም፣ ክትትል የለም። በዚህ መሣሪያ ላይ ብቻ ይቀመጣል።",
+    om: "Herrega hin jiru, kaffaltiin hin jiru, hordoffiin hin jiru. Meeshaa kana irratti qofa kuufama.",
+  },
+  "home.dash.progressTitle": { en: "Your progress", am: "የእርስዎ እድገት", om: "Adeemsa kee" },
+  "home.dash.lessonsRead": { en: "Lessons opened", am: "የተከፈቱ ትምህርቶች", om: "Barumsawwan banaman" },
+  "home.dash.quizBest": { en: "Best quiz score", am: "ምርጥ የፈተና ውጤት", om: "Qabxii qormaataa gaarii" },
+  "home.dash.lastLesson": { en: "Last lesson", am: "የመጨረሻ ትምህርት", om: "Barumsa dhumaa" },
+  "home.dash.notStarted": { en: "Not started", am: "አልተጀመረም", om: "Hin jalqabne" },
+  "home.dash.continue": { en: "Continue", am: "ቀጥል", om: "Itti fufi" },
+  "home.dash.takeQuiz": { en: "Take the quiz", am: "ፈተናውን ይውሰዱ", om: "Qormaata fudhadhu" },
+  "home.dash.reset": { en: "Reset progress", am: "እድገቱን አጽዳ", om: "Adeemsa haqi" },
+  "home.dash.complete": {
+    en: "You have opened every lesson and finished the quiz. Nothing is completed for good — come back whenever you need a reminder.",
+    am: "ሁሉንም ትምህርቶች ከፍተዋል፤ ፈተናውንም ጨርሰዋል። ማንኛውም ነገር ለዘላለም አልተጠናቀቀም — ማስታወሻ በሚያስፈልግዎት ጊዜ ይመለሱ።",
+    om: "Barumsawwan hunda bantee qormaata xumurteetta. Wanti guutummaatti xumurame hin jiru — yeroo yaadachiisa barbaaddetti deebi'i.",
+  },
+  "home.dash.askTitle": { en: "Ask Berhan", am: "በርሃንን ይጠይቁ", om: "Berhan gaafadhu" },
+  "home.dash.askBody": {
+    en: "A free assistant for plain questions about fees, contracts, passports and warning signs. It gives educational guidance, not an official check or a safety guarantee.",
+    am: "ስለ ክፍያ፣ ውል፣ ፓስፖርትና የማስጠንቀቂያ ምልክቶች ቀላል ጥያቄዎችን ለመጠየቅ ነፃ ረዳት። ትምህርታዊ መመሪያ ይሰጣል፤ ይፋዊ ማረጋገጫ ወይም የደህንነት ዋስትና አይደለም።",
+    om: "Gargaaraa bilisaa gaaffii salphaa kaffaltii, waliigaltee, paaspoortii fi mallattoo akeekkachiisaa irratti. Qajeelfama barnootaa kenna; mirkaneessa idilee ykn wabii nageenyaa miti.",
+  },
+  "home.dash.askCta": { en: "Open the assistant", am: "ረዳቱን ክፈት", om: "Gargaaraa bani" },
+  "home.dash.askPrivacy": {
+    en: "Free to use. Do not type names, ID numbers, addresses or passport details.",
+    am: "በነፃ ይጠቀሙ። ስሞችን፣ የመታወቂያ ቁጥሮችን፣ አድራሻዎችን ወይም የፓስፖርት ዝርዝሮችን አይጻፉ።",
+    om: "Bilisaan fayyadami. Maqaa, lakkoofsa eenyummaa, teessoo ykn bal'ina paaspoortii hin barreessin.",
+  },
+  "home.map.title": {
+    en: "Learn · Check · Decide",
+    am: "ይማሩ · ያረጋግጡ · ይወስኑ",
+    om: "Baradhu · Mirkaneessi · Murteessi",
+  },
+  "home.map.alt": {
+    en: "A winding path with three milestones: learn the basics, check an agency, then decide with support.",
+    am: "ሦስት መርጃዎች ያሉት ጠመዝማዛ መንገድ፦ መሰረታዊውን ይማሩ፣ ኤጀንሲ ያረጋግጡ፣ ከዚያ ከድጋፍ ጋር ይወስኑ።",
+    om: "Karaa marsee sadarkaa sadii qabu: bu'uura baradhu, ejensii mirkaneessi, sana booda deeggarsa waliin murteessi.",
+  },
+  "home.map.start": { en: "Start here", am: "እዚህ ይጀምሩ", om: "Asitti jalqabi" },
+  "home.map.startNote": {
+    en: "No account needed",
+    am: "አካውንት አያስፈልግም",
+    om: "Herregni hin barbaachisu",
+  },
+  "home.map.learn": { en: "Learn", am: "ይማሩ", om: "Baradhu" },
+  "home.map.check": { en: "Check", am: "ያረጋግጡ", om: "Mirkaneessi" },
+  "home.map.decide": { en: "Decide", am: "ይወስኑ", om: "Murteessi" },
+  "home.map.note": {
+    en: "Progress is saved in this browser only. Clear site data and it disappears.",
+    am: "እድገት በዚህ አሳሽ ውስጥ ብቻ ይቀመጣል። የጣቢያ መረጃን ካጸዱ ይጠፋል።",
+    om: "Adeemsi browser kana keessatti qofa kuufama. Odeeffannoo saaytii yoo haqxan ni bada.",
+  },
+  "home.safety.title": {
+    en: "If someone is in immediate danger",
+    am: "አንድ ሰው ወዲያውኑ አደጋ ላይ ካለ",
+    om: "Yoo namni tokko balaa hatattamaa keessa jiraate",
+  },
+  "home.safety.body": {
+    en: "This site cannot call for help. Contact local emergency services, or go to the nearest police station or hospital. The support page explains what this prototype can and cannot do.",
+    am: "ይህ ጣቢያ እርዳታ ሊጠራ አይችልም። የአካባቢውን የአደጋ ጊዜ አገልግሎት ያግኙ፣ ወይም ወደ ቅርብ ፖሊስ ጣቢያ ወይም ሆስፒታል ይሂዱ። የድጋፍ ገጹ ይህ ፕሮቶታይፕ ምን ማድረግ እንደሚችልና እንደማይችል ያብራራል።",
+    om: "Saaytiin kun gargaarsa waamuu hin danda'u. Tajaajila hatattamaa naannoo keessanii qunnamaa, ykn gara buufata poolisii ykn hospitaala dhihoo deemaa. Fuulli deeggarsaa pirototaayipiin kun maal gochuu akka danda'u fi hin dandeenye ibsa.",
+  },
+  "home.safety.cta": { en: "Read the support page", am: "የድጋፍ ገጹን ያንብቡ", om: "Fuula deeggarsaa dubbisi" },
+
+  "learn.title": { en: "Learn the basics", am: "መሰረታዊውን ይማሩ", om: "Bu'uura baradhu" },
+  "learn.sub": {
+    en: "Six short lessons. Opened lessons are marked in this browser so you can see your place — nothing is timed, and nothing is sent to an account.",
+    am: "ስድስት አጭር ትምህርቶች። የከፈቷቸው ትምህርቶች በዚህ አሳሽ ውስጥ ምልክት ይደረግባቸዋል፤ የቆሙበትን ቦታ እንዲያዩ ነው — ጊዜ አይገደብም፣ ወደ አካውንትም ምንም አይላክም።",
+    om: "Barumsa gabaabaa jaha. Barumsawwan banaman browser kana keessatti mallattoo argatu; iddoo kee ilaaluuf — yeroon hin daangeffamu, herregattis wanti hin ergamu.",
+  },
+  "learn.readCount": { en: "lessons opened", am: "የተከፈቱ ትምህርቶች", om: "barumsawwan banaman" },
+  "learn.index": { en: "Lessons", am: "ትምህርቶች", om: "Barumsawwan" },
+  "learn.keyPoints": { en: "Key points", am: "ዋና ነጥቦች", om: "Qabxii ijoo" },
+  "learn.example": { en: "Illustrative example", am: "ምሳሌ", om: "Fakkeenya" },
+  "learn.exampleNote": {
+    en: "Fictional scenario written for practice.",
+    am: "ለልምምድ የተፃፈ ምናባዊ ሁኔታ።",
+    om: "Haala yaadaa shaakalaaf barreeffame.",
+  },
+  "learn.reminder": { en: "Safety reminder", am: "የደህንነት ማስታወሻ", om: "Yaadachiisa nageenyaa" },
+  "learn.related": { en: "Read next", am: "ቀጥሎ ያንብቡ", om: "Itti aansee dubbisi" },
+  "learn.choose": { en: "Select a lesson", am: "ትምህርት ይምረጡ", om: "Barumsa filadhu" },
+  "learn.minutes": { en: "5 min read", am: "5 ደቂቃ ንባብ", om: "Daqiiqaa 5 dubbisa" },
+  "learn.back": { en: "All lessons", am: "ሁሉም ትምህርቶች", om: "Barumsawwan hunda" },
+  "learn.disclaimer": {
+    en: "These lessons are general education, not legal advice. For your own situation, speak to a labour officer or a trusted support service.",
+    am: "እነዚህ ትምህርቶች አጠቃላይ ትምህርት ናቸው፣ የሕግ ምክር አይደሉም። ለራስዎ ሁኔታ ከሠራተኛ ቢሮ ኃላፊ ወይም ከታመነ የድጋፍ አገልግሎት ጋር ይነጋገሩ።",
+    om: "Barumsawwan kunneen barnoota waliigalaa ti, gorsa seeraa miti. Haala kee mataa keetiif, qondaala hojjetaa ykn tajaajila deeggarsa amanamaa waliin dubbadhu.",
+  },
+  "learn.photoAlt": {
+    en: "A woman's hand writing notes in a notebook beside a desk in daylight",
+    am: "የሴት እጅ በቀን ብርሃን ጠረጴዛ አጠገብ ማስታወሻ ሲጽፍ",
+    om: "Harki dubartii ifa guyyaatti teessoo biranii yaadannoo barreessaa jira",
+  },
+
+  "agency.title": { en: "Agency check", am: "የኤጀንሲ ማረጋገጫ", om: "Mirkaneessa ejensii" },
+  "agency.sub": {
+    en: "Search a recruitment agency name or city in our sample list to see whether it appears, and whether it carries a recorded official warning.",
+    am: "የሥራ ስምሪት ኤጀንሲ ስም ወይም ከተማ በናሙና ዝርዝራችን ውስጥ ይፈልጉ፤ መታወቁን እና የተመዘገበ ይፋዊ ማስጠንቀቂያ መኖሩን ይመልከቱ።",
+    om: "Maqaa ejensii hojii ykn magaalaa tarree fakkeenyaa keenya keessatti barbaadi; ni argamaa, akeekkachiisni seera qabeessi galmeeffame jiraa jedhee ilaali.",
+  },
+  "agency.placeholder": { en: "Agency name or city", am: "የኤጀንሲ ስም ወይም ከተማ", om: "Maqaa ejensii ykn magaalaa" },
+  "agency.search": { en: "Search", am: "ፈልግ", om: "Barbaadi" },
+  "agency.clear": { en: "Clear search", am: "ፍለጋውን አጽዳ", om: "Barbaacha haqi" },
+  "agency.showAll": { en: "Show all sample agencies", am: "ሁሉንም ናሙና ኤጀንሲዎች አሳይ", om: "Ejensiiwwan fakkeenyaa hunda agarsiisi" },
+  "agency.count": { en: "agencies in the sample list", am: "ኤጀንሲዎች በናሙና ዝርዝሩ ውስጥ", om: "ejensiiwwan tarree fakkeenyaa keessatti" },
+  "agency.status.listed": { en: "Listed", am: "ተዘርዝሯል", om: "Tarreeffame" },
+  "agency.status.warning": { en: "Official warning", am: "ይፋዊ ማስጠንቀቂያ", om: "Akeekkachiisa seera qabeessa" },
+  "agency.status.notfound": { en: "Not found", am: "አልተገኘም", om: "Hin argamne" },
+  "agency.city": { en: "City", am: "ከተማ", om: "Magaalaa" },
+  "agency.destination": { en: "Usual destinations", am: "የተለመዱ መዳረሻዎች", om: "Bakka itti ergu" },
+  "agency.updated": { en: "Last updated", am: "መጨረሻ የተሻሻለው", om: "Yeroo dhumaa haaromfame" },
+  "agency.disclaimer": {
+    en: "Prototype sample data — not an official registry. A missing agency is not a safety verdict, and a listed agency is not a guarantee.",
+    am: "የናሙና መረጃ — ይፋዊ መዝገብ አይደለም። ያልተገኘ ኤጀንሲ የደህንነት ፍርድ አይደለም፤ የተዘረዘረ ኤጀንሲም ዋስትና አይደለም።",
+    om: "Odeeffannoo fakkeenyaa — galmee seera qabeessa miti. Ejensiin hin argamne murtii nageenyaa miti; kan tarreeffame garuu wabii miti.",
+  },
+  "agency.noResult.title": { en: "No match in our sample list", am: "በናሙና ዝርዝራችን ውስጥ አልተገኘም", om: "Tarree fakkeenyaa keenya keessatti hin argamne" },
+  "agency.noResult.body": {
+    en: "Not found in our sample data does NOT mean the agency is safe or unsafe — it means we have no record. Ask for the licence number and check it with the regional labour office before you sign anything or pay any fee.",
+    am: "በናሙና መረጃችን አለመገኘት ኤጀንሲው ደህንነቱ የተጠበቀ ወይም አደገኛ ነው ማለት አይደለም — መዝገብ የለንም ማለት ነው። ከመፈረምዎ ወይም ክፍያ ከመክፈልዎ በፊት የፍቃድ ቁጥሩን ጠይቀው በክልሉ የሠራተኛ ቢሮ ያረጋግጡ።",
+    om: "Odeeffannoo fakkeenyaa keessatti dhabamuu isaa jechuu ejensiin sun nagaa ykn balaa qaba jedhu miti — galmee hin qabnu jechuu qofa. Lakk. hayyamaa gaafachuu fi osoo hin mallatteessin ykn kaffaltii hin kaffalin dura waajjira hojjetaa naannoo waliin mirkaneessi.",
+  },
+  "agency.legend.title": { en: "What the chips mean", am: "ምልክቶቹ ምን ማለት ናቸው", om: "Mallattoowwan maal jechuu ta'an" },
+  "agency.legend.listed": {
+    en: "Appears in our sample list with a recorded licence reference. Verify that licence yourself before trusting it.",
+    am: "በናሙና ዝርዝሩ ውስጥ ከተመዘገበ የፍቃድ ማጣቀሻ ጋር ተገኝቷል። ከመተማመንዎ በፊት ፍቃዱን ራስዎ ያረጋግጡ።",
+    om: "Tarree fakkeenyaa keessatti wabii hayyamaa galmeeffame waliin argame. Osoo hin amanin dura hayyama sana ofii keetiin mirkaneessi.",
+  },
+  "agency.legend.warning": {
+    en: "Recorded official warning or repeated complaint pattern. Proceed with serious caution and never pay a large fee up front.",
+    am: "የተመዘገበ ይፋዊ ማስጠንቀቂያ ወይም ተደጋጋሚ ቅሬታ። በከፍተኛ ጥንቃቄ ይቀጥሉ፤ ትልቅ ክፍያ በቅድሚያ አይክፈሉ።",
+    om: "Akeekkachiisa seera qabeessa ykn komii irra deddeebi'aa. Of eeggannoo guddaan itti fufi; kaffaltii guddaa duraan hin kaffalin.",
+  },
+  "agency.legend.notfound": {
+    en: "No record in our sample data. Not a verdict — collect documents and ask questions before agreeing to anything.",
+    am: "በናሙና መረጃችን መዝገብ የለም። ፍርድ አይደለም — ሰነዶችን ሰብስበው ለመስማማት በፊት ጥያቄዎችን ይጠይቁ።",
+    om: "Galmee odeeffannoo fakkeenyaa keessatti hin jiru. Murtii miti — sanadoota walitti qabii osoo hin waliigalatin gaaffii gaafadhu.",
+  },
+
+  /* agency — tabs + AI risk check */
+  "agency.tabs.label": { en: "Agency check modes", am: "የኤጀንሲ ማረጋገጫ አማራጮች", om: "Haalota mirkaneessa ejensii" },
+  "agency.tab.directory": { en: "Sample directory", am: "የናሙና ዝርዝር", om: "Tarree fakkeenyaa" },
+  "agency.tab.ai": { en: "AI risk check", am: "የ AI ስጋት ምርመራ", om: "Sakatta'a balaa AI" },
+  "agency.ai.title": {
+    en: "Describe an offer you were given",
+    am: "የተሰጠዎትን ቅጥር ይግለጹ",
+    om: "Dhiyeessii sitti kenname ibsi",
+  },
+  "agency.ai.lede": {
+    en: "The assistant reads only what you type here and compares it with well-known recruitment-abuse patterns. Your description goes to the AI service for this one analysis and we keep no copy of it.",
+    am: "አጋዥው እዚህ የሚጽፉትን ብቻ አንብቦ ከታወቁ የቅጥር ብዝበዛ ምልክቶች ጋር ያነጻጽራል። መግለጫዎ ለዚህ አንድ ምርመራ ብቻ ወደ AI አገልግሎት ይላካል፤ ቅጂ አናስቀምጥም።",
+    om: "Gargaaraan asitti barreessite qofa dubbisee mallattoowwan miidhaa qacarii beekaman waliin madaala. Ibsi kee sakatta'iinsa kanaaf qofa tajaajila AItti ergama; nu kopii hin qabnu.",
+  },
+  "agency.ai.name": { en: "Agency name", am: "የኤጀንሲው ስም", om: "Maqaa ejensii" },
+  "agency.ai.namePh": {
+    en: "e.g. Bright Horizon Recruitment",
+    am: "ለምሳሌ፦ ብራይት ሆራይዘን ሪክሩትመንት",
+    om: "fkn Bright Horizon Recruitment",
+  },
+  "agency.ai.country": { en: "Destination country", am: "የመድረሻ አገር", om: "Biyya itti geessu" },
+  "agency.ai.countryPh": {
+    en: "e.g. Saudi Arabia, Kuwait, UAE",
+    am: "ለምሳሌ፦ ሳውዲ አረቢያ፣ ኩዌት፣ የተባበሩት አረብ ኤሚሬቶች",
+    om: "fkn Saudi Arabia, Kuwait, UAE",
+  },
+  "agency.ai.jobType": { en: "Job type", am: "የስራ ዓይነት", om: "Gosa hojii" },
+  "agency.ai.jobTypePh": {
+    en: "e.g. domestic worker, cleaner, caregiver",
+    am: "ለምሳሌ፦ የቤት ሰራተኛ፣ ጽዳት፣ ተንከባካቢ",
+    om: "fkn hojjettuu manaa, qulqulleessituu, kunuunsituu",
+  },
+  "agency.ai.fees": {
+    en: "Fees they asked you to pay",
+    am: "እንዲከፍሉ የተጠየቁት ክፍያ",
+    om: "Kaffaltii kaffaluu gaafatan",
+  },
+  "agency.ai.feesPh": {
+    en: "e.g. 5,000 ETB before travel",
+    am: "ለምሳሌ፦ ከመጓዝ በፊት 5,000 ብር",
+    om: "fkn imala dura ETB 5,000",
+  },
+  "agency.ai.promises": {
+    en: "Promises or offer details",
+    am: "የተገቡ ቃላት ወይም የቅጥሩ ዝርዝር",
+    om: "Waadaa ykn ibsa dhiyeessii",
+  },
+  "agency.ai.promisesPh": {
+    en: "Write the offer in your own words: salary, hours, contract, visa, who keeps your passport…",
+    am: "ቅጥሩን በራስዎ ቃላት ይጻፉ፦ ደመወዝ፣ የስራ ሰዓት፣ ውል፣ ቪዛ፣ ፓስፖርትዎን ማን እንደሚይዝ…",
+    om: "Dhiyeessii kana jecha keetiin barreessi: mindaa, sa'aatii hojii, waliigaltee, viizaa, paaspoortii kee eenyu akka qabatu…",
+  },
+  "agency.ai.submit": { en: "Analyze with AI", am: "በ AI ይመርምሩ", om: "AI waliin sakatta'i" },
+  "agency.ai.analyzing": {
+    en: "Analyzing the offer…",
+    am: "ቅጥሩ እየተመረመረ ነው…",
+    om: "Dhiyeessiin sakatta'amaa jira…",
+  },
+  "agency.ai.nameRequired": {
+    en: "Please enter the agency name first.",
+    am: "እባክዎ መጀመሪያ የኤጀንሲውን ስም ያስገቡ።",
+    om: "Maaloo dura maqaa ejensii galchi.",
+  },
+  "agency.ai.disclaimer": {
+    en: "AI guidance is educational. It is based only on what you type, it is not an official verification, and it is not a legal verdict.",
+    am: "የ AI መመሪያ ትምህርታዊ ነው። የተመሰረተው በጻፉት ላይ ብቻ ነው፤ ይፋዊ ማረጋገጫም ሆነ የፍርድ ውሳኔ አይደለም።",
+    om: "Qajeelfamni AI barnootaaf qofa. Wanta barreessite irratti hundaa'a; mirkaneessa idilee ykn murtii seeraa miti.",
+  },
+  "agency.ai.risk.LOW": {
+    en: "Fewer warning signs",
+    am: "ያነሱ የማስጠንቀቂያ ምልክቶች",
+    om: "Mallattoowwan akeekkachiisaa muraasa",
+  },
+  "agency.ai.risk.MEDIUM": {
+    en: "Caution advised",
+    am: "ጥንቃቄ ያስፈልጋል",
+    om: "Of eeggannoo barbaachisa",
+  },
+  "agency.ai.risk.HIGH": {
+    en: "Serious warning signs",
+    am: "ከባድ የማስጠንቀቂያ ምልክቶች",
+    om: "Mallattoowwan akeekkachiisaa cimaa",
+  },
+  "agency.ai.risk.UNKNOWN": {
+    en: "Not enough information",
+    am: "በቂ መረጃ የለም",
+    om: "Odeeffannoon gahaun hin jiru",
+  },
+  "agency.ai.summary": {
+    en: "What the assistant noticed",
+    am: "አጋዥው ያስተዋለው",
+    om: "Wanta gargaaraan hubate",
+  },
+  "agency.ai.redFlags": {
+    en: "Warning signs to take seriously",
+    am: "በቁም ነገር መወሰድ ያለባቸው ምልክቶች",
+    om: "Mallattoowwan cimsee ilaalamuu qaban",
+  },
+  "agency.ai.safeSteps": {
+    en: "Safer next steps",
+    am: "የተጠነቀቁ ቀጣይ እርምጃዎች",
+    om: "Tarkaanfiiwwan nagaa itti aanu",
+  },
+  "agency.ai.questions": {
+    en: "Questions to ask the agency",
+    am: "ኤጀንሲውን የሚጠይቁ ጥያቄዎች",
+    om: "Gaaffiiwwan ejensii gaafachuu qabdu",
+  },
+  "agency.ai.listen": {
+    en: "Listen to the summary",
+    am: "ማጠቃለያውን ያዳምጡ",
+    om: "Cuunfaa dhaggeeffadhu",
+  },
+  "agency.ai.stop": { en: "Stop audio", am: "ድምጹን ያቁሙ", om: "Sagalee dhaabi" },
+  "agency.ai.offline.title": {
+    en: "The AI check is offline right now",
+    am: "የ AI ምርመራው አሁን ከመስመር ውጭ ነው",
+    om: "Sakatta'i AI amma toora irra hin jiru",
+  },
+  "agency.ai.offline.body": {
+    en: "The assistant needs a connection to analyze an offer. You can still search the sample directory, and the support page explains what to check before relying on any listing.",
+    am: "አጋዥው ቅጥርን ለመመርመር ግንኙነት ይፈልጋል። አሁንም የናሙና ዝርዝሩን መፈለግ ይችላሉ፤ በማንኛውም ዝርዝር ከመተማመንዎ በፊት ምን ማረጋገጥ እንዳለብዎ የድጋፍ ገጹ ያብራራል።",
+    om: "Gargaaraan dhiyeessii sakatta'uuf qunnamtii barbaada. Ammas tarree fakkeenyaa barbaaduu dandeessa; osoo galmee kamiyyuu irratti hin hirkatin dura maal mirkaneessuu qabdu fuulli deeggarsaa ibsa.",
+  },
+  "agency.ai.offline.cta": {
+    en: "Open the sample directory",
+    am: "የናሙና ዝርዝሩን ይክፈቱ",
+    om: "Tarree fakkeenyaa bani",
+  },
+  "agency.ai.error": {
+    en: "The analysis could not be completed. Please try again.",
+    am: "ምርመራውን ማጠናቀቅ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    om: "Sakatta'iinsi xumuruu hin dandeenye. Maaloo irra deebi'ii yaali.",
+  },
+  "agency.ai.resultNote": {
+    en: "Educational guidance only. Use the sample directory for recorded listings, and the support page for what to check before trusting any contact — no entry is verified yet.",
+    am: "ትምህርታዊ መመሪያ ብቻ። ለተመዘገቡ ዝርዝሮች የናሙና ዝርዝሩን፣ በማንኛውም እውቂያ ከመተማመንዎ በፊት ምን ማረጋገጥ እንዳለብዎ ደግሞ የድጋፍ ገጹን ይጠቀሙ — እስካሁን ምንም መረጃ አልተረጋገጠም።",
+    om: "Qajeelfama barnootaa qofa. Galmee tarreefamaaf tarree fakkeenyaa fayyadami; osoo qunnamtii kamiyyuu irratti hin hirkatin dura maal mirkaneessuu qabdu fuula deeggarsaa irraa ilaali — hanga ammaatti galmeen tokkoon tokkoon hin mirkanaa'in.",
+  },
+
+  "quiz.title": { en: "Safety quiz", am: "የደህንነት ፈተና", om: "Qormaata nageenyaa" },
+  "quiz.sub": {
+    en: "Ten questions. Every answer comes with a short explanation, so even a wrong one teaches you something.",
+    am: "አስር ጥያቄዎች። ለሁሉም መልስ አጭር ማብራሪያ አለ፤ የተሳሳተ መልስም እንኳ የሚያስተምርዎት አለ።",
+    om: "Gaaffii kudhan. Deebii hundaaf ibsi gabaabaan jira; deebiin dogoggoraa ta'e illee wanta tokko si barsiisa.",
+  },
+  "quiz.questionLabel": { en: "Question", am: "ጥያቄ", om: "Gaaffii" },
+  "quiz.correct": { en: "Correct", am: "ትክክል", om: "Sirrii" },
+  "quiz.incorrect": { en: "Not quite", am: "ልክ አይደለም", om: "Sirrii miti" },
+  "quiz.correctAnswer": { en: "Correct answer", am: "ትክክለኛው መልስ", om: "Deebii sirrii" },
+  "quiz.next": { en: "Next question", am: "ቀጣዩ ጥያቄ", om: "Gaaffii itti aanu" },
+  "quiz.finish": { en: "See my score", am: "ውጤቴን አሳይ", om: "Qabxii koo agarsiisi" },
+  "quiz.restart": { en: "Start again", am: "እንደገና ጀምር", om: "Irra deebi'ii jalqabi" },
+  "quiz.score": { en: "Your score", am: "ውጤትዎ", om: "Qabxii kee" },
+  "quiz.result.high": {
+    en: "Strong instincts. You can name the warning signs — keep these questions in mind when a real offer arrives.",
+    am: "ጥሩ ግንዛቤ። የማስጠንቀቂያ ምልክቶችን መለየት ይችላሉ — እውነተኛ ዕድል ሲመጣ እነዚህን ጥያቄዎች አስታውሱ።",
+    om: "Hubannoon gaarii. Mallattoowwan akeekkachiisaa beekuu dandeessa — carraan dhugaan yeroo dhufu gaaffii kana yaadadhu.",
+  },
+  "quiz.result.mid": {
+    en: "A solid start. Review the lessons below — they cover exactly the situations you found tricky.",
+    am: "ጥሩ ጅምር። ከታች ያሉትን ትምህርቶች ይመልከቱ — ያስቸገሩዎትን ሁኔታዎች በትክክል ይሸፍናሉ።",
+    om: "Jalqaba cimaan. Barumsawwan gadii ilaali — haala si rakkisaa turan sirriitti hammata.",
+  },
+  "quiz.result.low": {
+    en: "Worth another pass. These situations are designed to feel normal, which is exactly why they work. Start with the recommended lessons.",
+    am: "እንደገና ማንበብ ይጠቅማል። እነዚህ ሁኔታዎች መደበኛ መስለው እንዲሰማ ተደርገው የተነደፉ ናቸው፤ ስለዚህም ነው የሚሠሩት። ከተመከሩት ትምህርቶች ይጀምሩ።",
+    om: "Irra deebi'ii dubbisuun barbaachisa. Haaloonni kunneen akka idilee ta'een dhagahamuuf qophaa'an — sababuma sanaaniis hojjetu. Barumsawwan gorfaman irraa jalqabi.",
+  },
+  "quiz.recommend": { en: "Lessons to revisit", am: "የሚመለሱባቸው ትምህርቶች", om: "Barumsa irra deebitanii ilaalan" },
+  "quiz.noMisses": {
+    en: "Nothing missed — every answer was right.",
+    am: "ያመለጠ የለም — ሁሉም መልስ ትክክል ነበር።",
+    om: "Wanti hafe hin jiru — deebiin hundi sirrii ture.",
+  },
+
+  "support.title": { en: "Support directory", am: "የድጋፍ ማውጫ", om: "Galmee deeggarsaa" },
+  "support.sub": {
+    en: "A prototype directory of the kinds of help that should exist. Every entry is marked unverified until a named reviewer checks it against an official source — no phone numbers are published yet.",
+    am: "መኖር ሊኖርባቸው የሚገባ የድጋፍ ዓይነቶች የናሙና ማውጫ። ስም ያለው ገምጋሚ ከይፋዊ ምንጭ እስኪያረጋግጥ እያንዳንዱ መረጃ ያልተረጋገጠ ተብሎ ይታያል — እስካሁን ምንም የስልክ ቁጥር አልታተመም።",
+    om: "Galmee fakkeenyaa gosa gargaarsaa jiraachuu qabu agarsiisu. Galmeen tokkoon tokkoon isaa hanga nama maqaa qabu madda seera qabeessa irraa mirkaneessutti \"hin mirkanaa'in\" jedhamee mallattoo qaba — hanga ammaatti lakkoofsi bilbilaa hin maxxanfamne.",
+  },
+  "support.verified": { en: "Verified", am: "የተረጋገጠ", om: "Mirkanaa'e" },
+  "support.unverified": { en: "Unverified", am: "ያልተረጋገጠ", om: "Hin mirkanaa'e" },
+  "support.service": { en: "Service", am: "አገልግሎት", om: "Tajaajila" },
+  "support.assistance": { en: "Assistance", am: "የድጋፍ ዓይነት", om: "Gosa gargaarsaa" },
+  "support.contact": { en: "Contact", am: "አግኙ", om: "Qunnamtii" },
+  "support.location": { en: "Location", am: "አካባቢ", om: "Bakka" },
+  "support.verifiedOn": { en: "Checked", am: "የተረጋገጠበት", om: "Mirkanaa'e" },
+  "support.unverifiedNote": {
+    en: "No contact details are published yet. Check official channels before relying on this entry.",
+    am: "እስካሁን የእውቂያ ዝርዝር አልታተመም። በዚህ መረጃ ከመተማመንዎ በፊት ይፋዊ መንገዶችን ያረጋግጡ።",
+    om: "Hanga ammaatti bal'inni qunnamtii hin maxxanfamne. Osoo galmee kana irratti hin hirkatin dura karaa seera qabeessa mirkaneessi.",
+  },
+  "support.disclaimer": {
+    en: "Prototype directory with no live contact numbers. Names and services are illustrative, and every entry still needs human verification before anyone should use it.",
+    am: "ሕያው የእውቂያ ቁጥር የሌለው የናሙና ማውጫ። ስሞችና አገልግሎቶች ምሳሌዎች ናቸው፤ ማንኛውም ሰው ከመጠቀሙ በፊት እያንዳንዱ መረጃ በሰው መረጋገጥ ይፈልጋል።",
+    om: "Galmee fakkeenyaa lakkoofsa qunnamtii qabatamaa hin qabne. Maqaan fi tajaajilli fakkeenyaaf; namni kamiyyuu osoo hin fayyadamin dura galmeen tokkoon tokkoon isaa mirkaneessa nama barbaada.",
+  },
+
+  "about.title": { en: "About Mengede", am: "ስለ መንገዴ", om: "Waa'ee Mengede" },
+  "about.lede": {
+    en: "Mengede — መንገዴ, “my road” in Amharic — exists for one reason: women in Ethiopia deserve to know what a safe job offer looks like before they travel, pay, or sign.",
+    am: "መንገዴ — በአማርኛ “የእኔ መንገድ” ማለት ነው — የተቋቋመው ለአንድ ምክንያት ነው፦ በኢትዮጵያ ያሉ ሴቶች ከመጓዝ፣ ከመክፈል ወይም ከመፈረም በፊት ደህንነቱ የተጠበቀ የሥራ ዕድል ምን እንደሚመስል ማወቅ ይገባቸዋል።",
+    om: "Mengede — መንገዴ, Afaan Amaaraatiin \"karaa koo\" jechuudha — sababa tokkoof jira: dubartoonni Itoophiyaa osoo hin imalin, hin kaffalin, hin mallatteessin dura carraan hojii nagaa maal akka fakkaatu beekuu qabu.",
+  },
+  "about.p1": {
+    en: "The platform was built after repeated conversations with job seekers who were asked for “processing fees”, handed contracts in a language they could not read, and told that their passports would be kept “for safekeeping”. None of those things are normal. All of them are preventable with information.",
+    am: "መድረኩ የተገነባው “የማስኬጃ ክፍያ” የተጠየቁ፣ ማንበብ በማይችሉት ቋንቋ ውል የተሰጣቸው እና ፓስፖርታቸው “ለደህንነት” እንደሚያዝ የተነገራቸው የሥራ ፈላጊዎች ከተደጋገሙ ውይይቶች በኋላ ነው። እነዚህ ሁሉ መደበኛ አይደሉም፤ በመረጃ መከላከል ይቻላል።",
+    om: "Waltajjiin kun dubartoota hojii barbaadan waliin haasaawaa irra deddeebi'een booda ijaarame — kanneen \"kaffaltii adeemsaa\" gaafataman, waliigaltee afaan dubbisuu hin dandeenyeen kennameef, akkasumas paaspoortiin isaanii \"eegumsaaf\" qabamee jira jedhaman. Kanneen hundi idilee miti; odeeffannoon ittisa.",
+  },
+  "about.limits.title": { en: "What this prototype is not", am: "ይህ ፕሮቶታይፕ ምን አይደለም", om: "Pirototaayipiin kun maal miti" },
+  "about.limit.1": {
+    en: "Not a registry. Every agency and support entry is sample data written for demonstration.",
+    am: "መዝገብ አይደለም። ሁሉም የኤጀንሲና የድጋፍ መረጃዎች ለማሳያ የተፃፉ ናሙናዎች ናቸው።",
+    om: "Galmee miti. Galmeen ejensii fi deeggarsaa hundi fakkeenya agarsiisaaf barreeffame dha.",
+  },
+  "about.limit.2": {
+    en: "Not legal advice. Laws and procedures change; confirm important details with an official labour office.",
+    am: "የሕግ ምክር አይደለም። ሕጎችና አሠራሮች ይለወጣሉ፤ አስፈላጊ ዝርዝሮችን ከይፋዊ የሠራተኛ ቢሮ ጋር ያረጋግጡ።",
+    om: "Gorsa seeraa miti. Seeronni fi adeemsi ni jijjiiramu; bal'ina barbaachisaa waajjira hojjetaa seera qabeessa waliin mirkaneessi.",
+  },
+  "about.limit.3": {
+    en: "Not a reporting channel. Chat text is sent to a free AI service to generate a reply and is not sent to any authority. We keep no copy; local progress stays in your browser.",
+    am: "የሪፖርት መንገድ አይደለም። የውይይት ጽሑፍ መልስ ለማመንጨት ወደ ነፃ የ AI አገልግሎት ይላካል፤ ወደ ማንኛውም ባለሥልጣን አይላክም። ቅጂ አናስቀምጥም፤ የአካባቢ እድገትዎ በአሳሽዎ ውስጥ ይቀመጣል።",
+    om: "Karaa gabaasaa miti. Barreeffamni haasawaa deebii uumuuf tajaajila AI bilisaatti ergama; gara aangoo kamiyyuutti hin ergamu. Nu kopii hin qabnu; adeemsi naannoo browser kee keessa tura.",
+  },
+  "about.photoAlt": {
+    en: "A woman smiling in a bright community learning space",
+    am: "ሴት በብሩህ የማህበረሰብ የመማሪያ ክፍል ውስጥ ስትፈገግ",
+    om: "Dubartii bakka barnoota hawaasaa ifa ta'e keessatti kolfitu",
+  },
+  "about.audience.title": { en: "Who it is for", am: "ለማን ነው", om: "Eenyuuf akka ta'e" },
+  "about.audience.body": {
+    en: "Women aged 18–35 in Addis Ababa, Oromia, Amhara, Sidama and the southern regions who are actively preparing to migrate for work, plus the family members and community volunteers who advise them.",
+    am: "በአዲስ አበባ፣ ኦሮሚያ፣ አማራ፣ ሲዳማና በደቡብ ክልሎች ለሥራ ለመሰደድ በትክክል የሚዘጋጁ ከ18–35 ዓመት ሴቶች፣ እንዲሁም የሚመክሯቸው የቤተሰብ አባላትና የማህበረሰብ በጎ ፈቃደኞች።",
+    om: "Dubartoonni umrii 18–35 Finfinnee, Oromiyaa, Amaaraa, Siidaamaa fi naannoo kibbaatti hojii barbaachisaan imaluuf qophaa'an, akkasumas miseensota maatii fi fedhiidhaan hawaasa gorsan.",
+  },
+
+  "privacy.title": { en: "Privacy", am: "ግላዊነት", om: "Dhuunfummaa" },
+  "privacy.lede": {
+    en: "Mengede is built to know as little about you as possible.",
+    am: "መንገዴ ስለ እርስዎ በተቻለ መጠን ትንሽ እንዲያውቅ ተደርጎ የተገነባ ነው።",
+    om: "Mengedeen waa'ee kee xiqqaa beekuuf qophaa'e.",
+  },
+  "privacy.1.title": { en: "No accounts", am: "አካውንት የለም", om: "Herregni hin jiru" },
+  "privacy.1.body": {
+    en: "There is nothing to sign up for: no email, no phone number, no password.",
+    am: "ለመመዝገብ የሚያስፈልግ ነገር የለም፦ ኢሜይል የለም፣ ስልክ ቁጥር የለም፣ የይለፍ ቃል የለም።",
+    om: "Galma ga'uuf wanti barbaachisu hin jiru: imeelii hin jiru, lakkoofsa bilbilaa hin jiru, jecha darbii hin jiru.",
+  },
+  "privacy.2.title": { en: "No survivor stories collected", am: "የተጎዱ ሰዎች ታሪክ አይሰበሰብም", om: "Seenaa miidhaa hin sassaabnu" },
+  "privacy.2.body": {
+    en: "We never ask you to describe what happened to you or to anyone you know. Learning is separate from disclosure.",
+    am: "በእርስዎ ወይም በሚያውቁት ሰው ላይ የተፈጸመውን እንዲገልጹ አንጠይቅም። መማር ከመግለጽ የተለየ ነው።",
+    om: "Wanti si ykn nama beektu irratti mudate akka ibsitu hin gaafannu. Barachuun ibsuu irraa adda.",
+  },
+  "privacy.3.title": {
+    en: "A little stays on your device",
+    am: "ትንሽ መረጃ በመሣሪያዎ ላይ ይቀመጣል",
+    om: "Xiqqaan meeshaa kee irratti tura",
+  },
+  "privacy.3.body": {
+    en: "Your language choice, the lessons you have opened and your best quiz score are saved in your browser's local storage so the app remembers your place. Clearing site data removes them.",
+    am: "የቋንቋ ምርጫዎ፣ የከፈቷቸው ትምህርቶችና ምርጥ የፈተና ውጤትዎ በአሳሽዎ አካባቢያዊ ማከማቻ ውስጥ ይቀመጣሉ፤ መተግበሪያው የቆሙበትን ቦታ እንዲያስታውስ ነው። የጣቢያ መረጃን ማጽዳት ያስወግዳቸዋል።",
+    om: "Filannoon afaanii, barumsawwan banatte fi qabxii qormaataa kee gaarii kuusaa naannoo browser kee keessatti kuufamu; appiin iddoo kee akka yaadatuuf. Odeeffannoo saaytii haquun isaan haqa.",
+  },
+  "privacy.4.title": { en: "No analytics, no tracking, no ads", am: "ትንታኔ የለም፣ ክትትል የለም፣ ማስታወቂያ የለም", om: "Xiinxalli hin jiru, hordoffiin hin jiru, beeksisni hin jiru" },
+  "privacy.4.body": {
+    en: "This prototype loads no trackers and shows no advertising. Search terms, quiz answers and progress stay inside your browser. The only outbound request is the text you choose to send to the free AI assistant.",
+    am: "ይህ ፕሮቶታይፕ ተከታታይ አይጭንም፣ ማስታወቂያም አያሳይም። የፍለጋ ቃላት፣ የፈተና መልሶችና እድገት በአሳሽዎ ውስጥ ይቆያሉ። ወደ ውጭ የሚላከው ብቸኛው ጥያቄ ለነፃው የ AI ረዳት ለመላክ የመረጡት ጽሑፍ ብቻ ነው።",
+    om: "Pirototaayipiin kun hordoftuu hin fe'u, beeksisa hin agarsiisu. Jechoonni barbaachaa, deebiin qormaataa fi adeemsi browser kee keessatti hafu. Gaaffiin ala ergamu tokko qofa: barreeffama gargaaraa AI bilisaaf erguuf filatte.",
+  },
+  "privacy.5.title": {
+    en: "What the AI assistant receives",
+    am: "የ AI ረዳቱ የሚቀበለው መረጃ",
+    om: "Gargaaraan AI maal fudhata",
+  },
+  "privacy.5.body": {
+    en: "When you use the chat or the offer check, the text you type is sent to a free third-party AI provider (Pollinations) to create a reply. Do not type names, ID or passport numbers, addresses, employer details or anything else that identifies a person. We do not build a profile and we keep no copy of the conversation.",
+    am: "ውይይቱን ወይም የቅጥር ምርመራውን ሲጠቀሙ የጻፉት ጽሑፍ መልስ ለመፍጠር ወደ ነፃ የሶስተኛ ወገን AI አገልግሎት (Pollinations) ይላካል። ስሞችን፣ የመታወቂያ ወይም የፓስፖርት ቁጥሮችን፣ አድራሻዎችን፣ የቀጣሪ ዝርዝሮችን ወይም ሰውን የሚለዩ ሌሎች ነገሮችን አይጻፉ። መገለጫ አንሠራም፤ የውይይቱን ቅጂም አናስቀምጥም።",
+    om: "Yeroo haasawaa ykn sakatta'iinsa dhiyeessii fayyadamtu, barreeffamni barreessite deebii uumuuf tajaajila AI bilisaa nama sadaffaa (Pollinations) tiin ergama. Maqaa, lakkoofsa eenyummaa ykn paaspoortii, teessoo, bal'ina qacaraa ykn wanta nama adda baasu biraa hin barreessin. Profaayilii hin ijaarru; kopii haasawaa hin qabnu.",
+  },
+  "privacy.outro": {
+    en: "If a person or an agency asks you to keep a secret from your family or from an official office, that secrecy itself is information — and a reason to slow down.",
+    am: "አንድ ሰው ወይም ኤጀንሲ ከቤተሰብዎ ወይም ከይፋዊ ቢሮ ምስጢር እንዲጠብቁ ከጠየቀዎ፣ ያ ምስጢራዊነት ራሱ መረጃ ነው — እና ቀስ ማለት ያለብዎበት ምክንያት።",
+    om: "Namni ykn ejensiin tokko maatii kee ykn waajjira seera qabeessaa irraa iccitii eeguu si gaafate, iccitiin sun mataan isaa odeeffannoo ti — akkasumas suuta jachuuf sababa.",
+  },
+
+  "footer.blurb": {
+    en: "A free, private education prototype for women seeking work in Ethiopia.",
+    am: "በኢትዮጵያ ሥራ ለሚፈልጉ ሴቶች ነፃ የግል ትምህርት ፕሮቶታይፕ።",
+    om: "Pirototaayipii barnootaa bilisaa fi dhuunfaa dubartoota Itoophiyaa keessatti hojii barbaadaniif.",
+  },
+  "footer.explore": { en: "Explore", am: "ያስሱ", om: "Sakatta'i" },
+  "footer.project": { en: "The project", am: "ፕሮጀክቱ", om: "Pirojektii" },
+  "footer.disclaimer": {
+    en: "Prototype for education. Sample data only — not an official registry, not legal advice, and not an emergency service.",
+    am: "ለትምህርት የተዘጋጀ ፕሮቶታይፕ። የናሙና መረጃ ብቻ — ይፋዊ መዝገብም ሕጋዊ ምክርም አይደለም፤ የአደጋ ጊዜ አገልግሎትም አይደለም።",
+    om: "Pirototaayipii barnootaaf. Odeeffannoo fakkeenyaa qofa — galmee seera qabeessa miti, gorsa seeraas miti, tajaajila hatattamaas miti.",
+  },
+  "footer.reviewNote": {
+    en: "Amharic and Afaan Oromo safety text is a draft awaiting review by native-speaking community reviewers. Tigrinya uses English fallback in this prototype.",
+    am: "የአማርኛና የአፋን ኦሮሞ የደህንነት ጽሑፍ በአገር በቀል ተናጋሪ የማህበረሰብ ገምጋሚዎች እስኪገመገም ረቂቅ ነው። ትግርኛ በዚህ ፕሮቶታይፕ በእንግሊዝኛ ይተካል።",
+    om: "Barreeffamni nageenyaa Afaan Amaaraa fi Afaan Oromoo hanga namoota hawaasaa afaan dhalootaa dubbatan gamaaggamaniitti qorannoo jalqabaa dha. Tigriin pirototaayipii kana keessatti Ingiliffaan bakka bu'a.",
+  },
+
+  /* assistant */
+  "assistant.open": { en: "Berhan assistant", am: "በርሃን ረዳት", om: "Berhan gargaarsaa" },
+  "assistant.close": { en: "Close assistant", am: "ረዳቱን ዝጋ", om: "Gargaarsa cufi" },
+  "assistant.chat": { en: "Chat", am: "ዕላል", om: "Haasaa" },
+  "assistant.drama": { en: "Radio drama", am: "ሬዲዮ ድራማ", om: "Raadiyoo dramaa" },
+  "assistant.placeholder": { en: "Type your question...", am: "ጥያቄህን አስገባ...", om: "Gaaffii kee barreessi..." },
+  "assistant.send": { en: "Send", am: "ላክ", om: "Ergi" },
+  "assistant.mic": { en: "Record voice message", am: "የድምፅ መልእክት ቅረጽ", om: "Ergaa sagantaa galchi" },
+  "assistant.stop": { en: "Stop", am: "ቁም", om: "Dhaabi" },
+  "assistant.play": { en: "Listen", am: "አዳምጥ", om: "Dhaga'i" },
+  "assistant.thinking": { en: "Berhan is thinking...", am: "በርሃን በማሰብ ላይ...", om: "Berhan yaadaa jira..." },
+  "assistant.offline": {
+    en: "The AI assistant is not available right now. Here is short offline safety guidance instead:",
+    am: "የኤአይ ረዳቱ አሁን አይገኝም። በምትኩ አጭር የከመስመር ውጭ የደህንነት መመሪያ ይኸው፦",
+    om: "Gargaaraan AI amma hin jiru. Bakka bu'ee qajeelfama nageenyaa gabaabaa offline kana fayyadami:",
+  },
+  "assistant.topic.agency": { en: "Fake agency offer", am: "የሐሰት ኤጀንሲ ማቅረቢያ", om: "Sobaa ejensii carraa" },
+  "assistant.topic.passport": { en: "Passport confiscation", am: "ፓስፖርት መያዝ", om: "Paaspoortii qabamuu" },
+  "assistant.topic.help": { en: "Safe help-seeking", am: "ደህንነቱ የተጠበቀ ረዳት መፈለግ", om: "Nageenya qabu gargaarsa barbaachuu" },
+  "assistant.generate": { en: "Generate drama", am: "ድራማ ፍጠር", om: "Dramaa uumi" },
+  "assistant.generating": { en: "Writing your drama...", am: "ድራማዎን በመጻፍ ላይ...", om: "Dramaa kee barreessaa jira..." },
+  "assistant.transcript": { en: "Transcript", am: "ጽሑፍ", om: "Barreeffama" },
+  "assistant.voice": { en: "Voice", am: "ድምፅ", om: "Sagantaa" },
+  "assistant.speed": { en: "Speed", am: "ፍጥነት", om: "Saffisa" },
+  "assistant.pitch": { en: "Pitch", am: "የድምፅ ቁመት", om: "Ol'aantummaa sagantaa" },
+  "assistant.free": {
+    en: "Free · no account · no stored chat",
+    am: "ነፃ · አካውንት የለም · ውይይት አይቀመጥም",
+    om: "Bilisaa · herrega hin jiru · haasaa hin kuufamu",
+  },
+  "assistant.newChat": { en: "New chat", am: "አዲስ ውይይት", om: "Haasaa haaraa" },
+  "assistant.intro": {
+    en: "Ask a plain question about an offer, a fee, a contract or a passport. Berhan gives short educational guidance and will not ask for your name or personal details.",
+    am: "ስለ ቅጥር፣ ክፍያ፣ ውል ወይም ፓስፖርት ቀላል ጥያቄ ይጠይቁ። በርሃን አጭር ትምህርታዊ መመሪያ ይሰጣል፤ ስምዎን ወይም የግል ዝርዝሮችዎን አይጠይቅም።",
+    om: "Waa'ee dhiyeessii, kaffaltii, waliigaltee ykn paaspoortii gaaffii salphaa gaafadhu. Berhan qajeelfama barnootaa gabaabaa kenna; maqaa ykn bal'ina dhuunfaa kee hin gaafatu.",
+  },
+  "assistant.quick.fee": {
+    en: "An agency asked me to pay a fee before I travel. Is that normal?",
+    am: "ኤጀንሲው ከመጓዜ በፊት ክፍያ እንድከፍል ጠየቀኝ። ይህ መደበኛ ነው?",
+    om: "Ejensiin tokko osoo hin imalin dura kaffaltii akkan kaffalu na gaafate. Kun idilee dhaa?",
+  },
+  "assistant.quick.passport": {
+    en: "My employer wants to keep my passport. What should I do?",
+    am: "ቀጣሪዬ ፓስፖርቴን ሊይዝ ይፈልጋል። ምን ማድረግ አለብኝ?",
+    om: "Qacarri koo paaspoortii koo qabachuu barbaada. Maal gochuu qaba?",
+  },
+  "assistant.quick.agency": {
+    en: "How can I check whether a recruitment agency is licensed?",
+    am: "የሥራ ስምሪት ኤጀንሲ ፈቃድ እንዳለው እንዴት ማረጋገጥ እችላለሁ?",
+    om: "Ejensiin hojii hayyama qabaachuu isaa akkamitti mirkaneessuu danda'a?",
+  },
+  "assistant.micUnsupported": {
+    en: "Voice typing is not available in this browser. Please type your question.",
+    am: "በዚህ አሳሽ የድምፅ ጽሑፍ አይገኝም። እባክዎ ጥያቄዎን ይጻፉ።",
+    om: "Barreessuun sagantaa browser kana keessatti hin jiru. Maaloo gaaffii kee barreessi.",
+  },
+  "assistant.consent": {
+    en: "Your message goes to a free AI service. Do not type names, ID numbers or addresses.",
+    am: "መልእክትዎ ወደ ነፃ የ AI አገልግሎት ይላካል። ስሞችን፣ የመታወቂያ ቁጥሮችን ወይም አድራሻዎችን አይጻፉ።",
+    om: "Ergaan kee tajaajila AI bilisaatti ergama. Maqaa, lakkoofsa eenyummaa ykn teessoo hin barreessin.",
+  },
+  "assistant.error": {
+    en: "The assistant could not answer just now. Please try again, or use the offline safety steps.",
+    am: "ረዳቱ አሁን መልስ ሊሰጥ አልቻለም። እባክዎ እንደገና ይሞክሩ ወይም ከመስመር ውጭ የደህንነት እርምጃዎችን ይጠቀሙ።",
+    om: "Gargaaraan amma deebii kennuu hin dandeenye. Maaloo irra deebi'ii yaali, ykn tarkaanfii nageenyaa toora alaa fayyadami.",
+  },
+  "assistant.offlineNote": {
+    en: "The free AI service is busy or unavailable right now, so this is a short offline safety guide instead of a live AI answer. The free service asks for a pause of up to a minute between questions.",
+    am: "ነፃው የ AI አገልግሎት አሁን ሥራ ላይ ነው ወይም አይገኝም፤ ስለዚህ ይህ ከ AI መልስ ይልቅ አጭር ከመስመር ውጭ የደህንነት መመሪያ ነው። ነፃው አገልግሎት በጥያቄዎች መካከል እስከ አንድ ደቂቃ እረፍት ይጠይቃል።",
+    om: "Tajaajilli AI bilisaa amma hojii irra jira ykn hin jiru; kanaaf deebii AI irra qajeelfama nageenyaa toora alaa gabaabaa kana. Tajaajilli bilisaan gaaffiiwwan gidduutti hanga daqiiqaa tokkoof boqonnaa gaafata.",
+  },
+  "assistant.speechUnsupported": {
+    en: "Read-aloud is not available in this browser. You can still read the text.",
+    am: "በዚህ አሳሽ ድምፅ ማንበብ አይገኝም። ጽሑፉን ማንበብ ይችላሉ።",
+    om: "Sagantaan dubbisuu browser kana keessatti hin jiru. Barreeffama dubbisuu dandeessa.",
+  },
+  "assistant.dramaIntro": {
+    en: "A short scene to practise the conversation before it happens. The browser reads it aloud if your device has a matching voice.",
+    am: "ውይይቱ ከመፈጸሙ በፊት ለመለማመድ አጭር ትእይንት። መሣሪያዎ ተስማሚ ድምፅ ካለው አሳሹ ጮክ ብሎ ያነበዋል።",
+    om: "Haasaa osoo hin ta'in dura shaakaluuf agarsiisa gabaabaa. Meeshaan kee sagantaa mijaawaa yoo qabaate browser dubbisa.",
+  },
+  "assistant.dismiss": { en: "Dismiss", am: "ዝጋ", om: "Cufi" },
+
+
+};
+
+/* Merge Tigrinya overlay */
+import { TI } from "./strings.ti";
+for (const k in TI) {
+  if (STRINGS[k]) STRINGS[k].ti = TI[k];
+}

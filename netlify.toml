@@ -1,0 +1,9 @@
+# Netlify config. Static output; the assistant uses keyless Pollinations
+# directly from the browser with a local offline fallback, so no serverless
+# function or API key is required. SPA rewrite lives in public/_redirects.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"

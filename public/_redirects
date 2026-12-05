@@ -1,0 +1,6 @@
+# Single-page app: send unknown routes to index.html so refreshing
+# /learn, /quiz, /support, etc. works. On a static host there is no
+# /api/*; calls there simply fail and the app falls back to keyless
+# Pollinations + local offline guidance. Files in public/ (favicon,
+# og-mengede.png, _redirects) are served as-is and not rewritten.
+/*  /index.html  200
